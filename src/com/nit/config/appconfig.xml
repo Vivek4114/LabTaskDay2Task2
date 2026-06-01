@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+           
+           <bean id="sm" class="com.nit.sbean.SubjectMarks">
+           	<constructor-arg name="subjectA" value="78"></constructor-arg>
+           	<constructor-arg name="subjectB" value="82"></constructor-arg>
+           	<constructor-arg name="subjectC" value="90"></constructor-arg>
+           </bean>
+           
+           <bean id="erp" class="com.nit.sbean.ExamResultProcessor">
+          	<constructor-arg name="subjectmarks" ref="sm"></constructor-arg> 
+           </bean>
+</beans>
